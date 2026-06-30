@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛍️ Myntra Shopping Portal — React Full Stack Demo
 
 A production-grade Myntra-style shopping portal demonstrating all 14 React + Redux patterns.
@@ -206,3 +207,7 @@ npm test           # Run Jest tests
 2. **Emoji as images** — avoids external image hosting; replace with `<img>` tags in production
 3. **Simulated API** — `queryFn` in RTK Query simulates server delay; replace with real `baseUrl`
 4. **RTK Query + Redux** — both used intentionally to demonstrate both patterns; typically pick one
+=======
+# MyntraApp
+Application similar to Myntra - Shopping portal
+>>>>>>> f245ebbd0491c8fcf8d9b37ea773a511262a3d23
